@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Kisses</title>
+    <!-- Retro web fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Load TensorFlow.js and Teachable Machine libraries from CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@1.3.1/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Free Kisses</h1>
+        <div id="webcam-container"></div>
+        <p class="instructions">Make a kissy face and get close to your screen!</p>
+        <button id="start-btn" onclick="init()">Give it access to your camera</button>
+    </div>
+
+    <!-- Kiss Animation Overlay -->
+    <div id="kiss-overlay">
+        <img src="kissing_lips.png" class="kiss-image" alt="Kissing Lips">
+    </div>
+
+    <!-- Our application logic -->
+    <script src="script.js"></script>
+</body>
+
+</html>
